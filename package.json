@@ -1,0 +1,12 @@
+{
+  "name": "datafox-labs-user-guide",
+  "private": true,
+  "type": "module",
+  "description": "Datafox Labs user guides, served by GitHub Pages from docs/.",
+  "scripts": {
+    "images": "node scripts/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}
